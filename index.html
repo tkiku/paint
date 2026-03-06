@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Simple Paint</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="app">
+      <header class="app-header">
+        <h1 class="app-title">Simple Paint</h1>
+      </header>
+      <main class="app-main">
+        <section class="toolbar">
+          <div class="toolbar-group">
+            <label class="toolbar-label">色</label>
+            <input id="colorPicker" type="color" value="#222222" />
+          </div>
+          <div class="toolbar-group">
+            <label for="brushSize" class="toolbar-label">太さ</label>
+            <input
+              id="brushSize"
+              type="range"
+              min="1"
+              max="40"
+              value="8"
+            />
+            <span id="brushSizeValue" class="toolbar-value">8 px</span>
+          </div>
+          <div class="toolbar-group toolbar-group-stamp">
+            <span class="toolbar-label">スタンプ</span>
+            <button id="stampStarBtn" class="btn ghost btn-sm" type="button">
+              ★ 星
+            </button>
+            <button id="stampFlowerBtn" class="btn ghost btn-sm" type="button">
+              ✿ 花
+            </button>
+          </div>
+          <div class="toolbar-group toolbar-group-actions">
+            <button id="eraserBtn" class="btn ghost" type="button">
+              消しゴム
+            </button>
+            <button id="undoBtn" class="btn" type="button">戻す</button>
+            <button id="clearBtn" class="btn" type="button">全部消す</button>
+            <button id="saveBtn" class="btn primary" type="button">
+              画像として保存
+            </button>
+          </div>
+        </section>
+        <section class="canvas-wrapper">
+          <canvas id="canvas"></canvas>
+          <div class="canvas-hint">ドラッグしてお絵描きできます</div>
+        </section>
+      </main>
+      <footer class="app-footer">
+        <span>Simple Paint - ローカルで動作するシンプルなお絵描きアプリ</span>
+      </footer>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>

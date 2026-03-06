@@ -1,0 +1,15 @@
+{
+  "name": "simple-paint",
+  "version": "1.0.0",
+  "description": "シンプルでモダンなブラウザお絵描きアプリ",
+  "scripts": {
+    "start": "npx serve ."
+  },
+  "keywords": [
+    "paint",
+    "canvas",
+    "drawing"
+  ],
+  "author": "",
+  "license": "MIT"
+}
